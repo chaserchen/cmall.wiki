@@ -1,4 +1,4 @@
-* id　标记  
+* id　一条数据唯一标记  
 
 * product_id　商品编码(对应tmall_product)  
 
